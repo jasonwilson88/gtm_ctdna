@@ -1,0 +1,62 @@
+####################################
+# Data
+####################################
+# Ignore raw data and SRA/cache
+data/*
+data/SRR*/    # SRA cache + ref chunks
+data/tmp_pre/
+data/tmp_post/
+
+####################################
+# Results
+####################################
+
+# Ignore all results by default
+results/*
+
+# --- Keep VCFs and their indexes ---
+!results/vcf/
+!results/vcf/*.vcf.gz
+!results/vcf/*.tbi
+# Optional: allow stats/tsv if you want them tracked
+!results/vcf/*.stats
+!results/vcf/*.tsv
+
+# --- Keep QC HTML reports (ignore heavy internals) ---
+!results/qc/
+!results/qc/*.html
+!results/qc/*.png
+results/qc/*.zip
+results/qc/multiqc_data/
+
+# --- Ignore BAMs and intermediate alignments ---
+results/bam/
+
+# --- Plots: track only if you intentionally add something ---
+results/plots/
+
+####################################
+# References
+####################################
+# Ignore large reference FASTA and indices
+refs/hg19.fa
+refs/hg19.fa.*
+refs/refGene.txt
+refs/kras_exons.bed
+
+# Keep only the small BED defining KRAS exons
+!refs/kras_exons.clean.bed
+
+####################################
+# Tool-generated garbage / misc
+####################################
+*.log
+*.tmp
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+
+# SnpEff auto-generated outputs (not used in final analysis)
+snpEff_summary.html
+snpEff_genes.txt
+

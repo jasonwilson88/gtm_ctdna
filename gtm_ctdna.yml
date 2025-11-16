@@ -1,0 +1,20 @@
+name: gtm_ctdna
+channels: [conda-forge, bioconda, defaults]
+channel_priority: strict
+
+dependencies:
+  - python=3.11
+  - bwa=0.7.17
+  - samtools=1.20
+  - bcftools=1.20
+  - htslib=1.20
+  - libdeflate=1.20
+  - picard=2.27.5
+  - gatk4=4.5.0.0
+  - varscan=2.4.6
+  - bedtools=2.31.1
+  - fastqc=0.11.9
+  - multiqc=1.15
+  - fastp=0.23.4
+  - snpeff=5.1
+  - openjdk=17
